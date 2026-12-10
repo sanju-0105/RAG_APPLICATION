@@ -99,12 +99,11 @@ if uploaded_file is not None:
 
         # 11. Create LLM
 
-        llm = ChatGroq(
-            #model="llama-3.1-8b-instant",
-            model = "openai/gpt-oss-20b",
-            temperature=0.1
-        )
-
+       llm = ChatGroq(
+    model="openai/gpt-oss-20b",
+    temperature=0.1,
+    groq_api_key=st.secrets["GROQ_API_KEY"]
+)
 
         # 12. Prompt
 
